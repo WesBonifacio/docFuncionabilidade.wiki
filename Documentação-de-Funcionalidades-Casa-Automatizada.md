@@ -7,9 +7,7 @@ O aplicativo tem como propósito fornecer de uma forma simples e pratica um meca
 
 A aplicação deste projeto em uma casa poderá auxiliar pessoas com dificuldade em locomoção ou até mesmo trazer comodidade para o público em geral. Além destes fatores, uma visão do tempo de uso dos aparelhos da residência, poderá ser feita por meio dos registros
 
-# Funcionalidades da empresa
-
-## Controle
+# Controle
 -O controle será por meio de botões que será posto em sequência com a descrição do seu respectivo controle.
 
 -Acesso a tela de controle será pela tela inicial ou pelo rodapé do aplicativo.
@@ -18,7 +16,7 @@ A aplicação deste projeto em uma casa poderá auxiliar pessoas com dificuldade
 
 -Não terá dois botões para o mesmo dispositivo.
 
-## Registros
+# Registros
 
 -Registra o tempo ligado de cada dispositivo da casa.
 
@@ -36,7 +34,7 @@ Problemas:
 
 -Não é possível monitorar o uso dos dispositivos da residência por cada aplicativo que se conectou.
 
-## Sobre
+# Sobre
 
 -Acesso a tela de sobre será pela tela inicial ou pelo rodapé do aplicativo.
 
